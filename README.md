@@ -1,4 +1,4 @@
-# Dipesh Shrestha — transportation engineering portfolio
+# Dipesh Shrestha: transportation engineering portfolio
 
 This package is a complete static GitHub Pages website. It contains the redesigned homepage, all eleven original project URLs, the research and printable profile pages, shared CSS and JS, and all 61 referenced original technical images.
 
